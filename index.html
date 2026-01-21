@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="I am a full stack developer. Contact to create a Websites and Web apps.">
+    <title>Personal Portfolio Website - Sarwagya Acharya</title>
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome-animation/1.1.0/font-awesome-animation.min.css"
+        referrerpolicy="no-referrer"
+    />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Quicksand:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/global.css" />
+    <link rel="stylesheet" href="css/hero.css" />
+    <link rel="stylesheet" href="css/common.css" />
+    <link rel="stylesheet" href="css/skill.css" />
+    <link rel="stylesheet" href="css/about.css" />
+    <link rel="stylesheet" href="css/sidebar.css" />
+
+</head>
+<body>
+    
+    <nav class="sidebar">
+        <i id="hamburger" class="fa-solid fa-bars sidebar_hamburger"></i>
+
+        <div class="sidebar_content">
+            <ul class="sidebar_list">
+                <li>
+                    <a href="#hero">Home</a>
+                </li>
+                <li>
+                    <a href="#skills">Skills</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+
+
+    <section id="hero">
+        <h1>
+            Hi! <br> I am Sarwagya <br> I am a Developer
+        </h1>
+        <p>Computer Engineering</p>
+        <button class="contactme">
+            <span>Contact Me</span>
+            <i class="fa-regular fa-envelope"></i>
+        </button>
+    </section>
+
+    <section id="about" class="section">
+        <p class="section_title">About Me</p>
+        <p class="section_subtitle">Who am i?</p>
+
+        <p class="about_description">
+            <span><strong>Hi, I am Sarwagya. </strong></span>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Fugit iure nostrum eveniet nihil pariatur sit eligendi accusamus voluptate repellendus ad omnis aut aperiam quam, minus illum mollitia a cum, similique fugiat reiciendis ipsam repellat minima aliquam voluptatem!
+        </p>
+
+    </section>
+    <section>
+        <div class="about_skills">
+            <div class="about_skills_box">
+                <i class="fa-solid fa-ear-listen"></i>
+                <h3>graphic design</h3>
+            </div>
+            <div class="about_skills_box">
+                <i class="fa-solid fa-globe"></i>
+                <h3>web design</h3>
+            </div>
+            <div class="about_skills_box">
+                <i class="fa-solid fa-database"></i>
+                <h3>software</h3>
+            </div>
+            <div class="about_skills_box">
+                <i class="fa-solid fa-mobile"></i>
+                <h3>application</h3>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section">
+        <p class="section_title">My Speciality</p>
+        <p class="section_subtitle">My Skills</p>
+        <div class="all_skills">
+            <div class="skill">
+                <p>Html5</p>
+                <div class="skill_bg_box">
+                    <div class="skill_percent_box">
+                        <span>80%</span>
+                    </div>
+                </div>
+                <p>CSS3</p>
+                <div class="skill_bg_box">
+                    <div class="skill_percent_box" style="width: 70%; background-color:red;" >
+                        <span>70%</span>
+                    </div>
+                </div>
+                <p>JavaScript</p>
+                <div class="skill_bg_box">
+                    <div class="skill_percent_box" style="width: 90%; background-color:coral;" >
+                        <span>90%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+    </section>
+
+    <script>
+        const hamburger = document.querySelector("#hamburger");
+
+        hamburger.addEventListener("click", function() {
+            hamburger.classList.toggle("sidebar_hamburger_translate");
+        });
+    </script>
+
+</body>
+</html>
