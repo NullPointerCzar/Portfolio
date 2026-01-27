@@ -1,36 +1,37 @@
-.skill{
+.skill {
     margin-bottom: 20px;
 }
 
 .skill > p {
     margin-bottom: 10px;
+    font-weight: 500;
 }
 
 .skill_bg_box {
     background-color: #f2fef7;
-    position: relative;
-
+    border-radius: 6px;
+    height: 6px;
 }
 
-.skill_percent_box{
-    height: 6px;
+.skill_percent_box {
+    height: 100%;
     background: #2c98f0;
     width: 80%;
     border-radius: 6px;
-    color: #2c98f0;
-    margin-bottom: 15px;
+    position: relative;
 }
 
-.skill_percent_box > span{
+.skill_percent_box > span {
     position: absolute;
     top: -22px;
     right: 0;
     font-size: 12px;
     font-weight: 600;
     line-height: 1.2;
+    color: inherit;
 }
 
-@media screen and (min-width: 768px) {
+@media (min-width: 1024px) {
     .all_skills {
         display: grid;
         grid-template-columns: repeat(2, 1fr);
