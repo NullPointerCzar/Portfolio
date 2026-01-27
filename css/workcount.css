@@ -1,0 +1,51 @@
+#workcount{
+    align-items: center;
+    background-image: url(https://external-content.duckduckgo.com/iu/?u=http%3A%2F%2Fwallpapercave.com%2Fwp%2FvOJsqkP.jpg&f=1&nofb=1&ipt=3c364753cc7931201bb16e20b8178bf9f5c094343d5e8c192a7e31982608e65e);
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 70px 15px;
+    /* margin-top: 100px; */
+    position: relative;
+
+    
+}
+.count{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+@media screen and (min-width: 768px) {
+    .count {
+        flex-direction: row;
+        gap: 40px;
+        justify-content: space-evenly;
+    }
+}
+
+.comp{
+    display: flex;
+    gap: 25px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.comp > h3{
+    color: whitesmoke;
+    font-weight: bold;
+    font-size: 30px;
+    letter-spacing: 4px;
+}
+
+.comp > p{
+    color: whitesmoke;
+    align-items: center;
+    letter-spacing: 6px;
+}
